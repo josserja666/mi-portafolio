@@ -1,0 +1,124 @@
+/* 1. RESETEO Y VARIABLES: Limpiamos los márgenes por defecto y definimos colores */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth; /* Hace que el salto entre secciones sea suave */
+}
+
+body {
+    background-color: #0f172a; /* Fondo oscuro moderno (Slate 900) */
+    color: #f8fafc; /* Texto claro */
+}
+
+/* 2. BARRA DE NAVEGACIÓN (Navbar) */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 10%;
+    background-color: #1e293b; /* Fondo un poco más claro para contraste */
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #38bdf8; /* Azul celeste tecnológico */
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.nav-links a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #38bdf8; /* Cambia de color al pasar el mouse */
+}
+
+/* 3. SECCIÓN HERO (La primera pantalla) */
+.hero {
+    height: 80vh; /* Ocupa el 80% de la altura de la pantalla */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 1rem;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.highlight {
+    color: #38bdf8;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    color: #94a3b8;
+    max-width: 600px;
+    margin: 0 auto 2rem auto;
+}
+
+/* Botón interactivo */
+.btn {
+    display: inline-block;
+    padding: 0.75rem 2rem;
+    background-color: #38bdf8;
+    color: #0f172a;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.btn:hover {
+    background-color: #0ea5e9;
+    transform: translateY(-3px); /* Pequeño efecto de flotado */
+}
+
+/* 4. SECCIÓN SOBRE MÍ */
+.about {
+    padding: 5rem 10%;
+    background-color: #1e293b;
+    text-align: center;
+}
+
+.about h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+    color: #38bdf8;
+}
+
+.about p {
+    font-size: 1.1rem;
+    color: #cbd5e1;
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.8;
+}
+
+/* 5. FOOTER */
+footer {
+    text-align: center;
+    padding: 2rem;
+    background-color: #0f172a;
+    color: #64748b;
+    font-size: 0.9rem;
+}
